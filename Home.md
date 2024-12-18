@@ -1,7 +1,7 @@
 # ChronoSwitch
 
 ## Prerequisites 
-### Download the [latest release](https://github.com/krazynez/ChronoSwitch/releases/latest/download/ChronoSwitch.zip)
+*Download the [latest release](https://github.com/krazynez/ChronoSwitch/releases/latest/download/ChronoSwitch.zip)
 
 ## Setup
 * From the Zip file drag & drop the `PSP` folder on your Memory Stick/Internal Storage. Merge if prompted.
